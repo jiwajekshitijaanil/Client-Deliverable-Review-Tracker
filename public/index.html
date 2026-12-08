@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Deliverable Review Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Deliverable Tracker</h1>
+        <p>Manage client projects and review progress</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Deliverables</h3>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <h2 id="pending">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>In Review</h3>
+                <h2 id="review">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Approved</h3>
+                <h2 id="approved">0</h2>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add New Deliverable</h2>
+
+            <form id="deliverableForm">
+                <input id="client" placeholder="Client Name" required>
+                <input id="project" placeholder="Project Name" required>
+                <input id="title" placeholder="Deliverable Title" required>
+                <input id="due_date" type="date">
+
+                <button type="submit">Add Deliverable</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2>All Deliverables</h2>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Client</th>
+                            <th>Project</th>
+                            <th>Deliverable</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                            <th>Feedback</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="deliverableList"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
